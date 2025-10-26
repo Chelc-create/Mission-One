@@ -1,0 +1,331 @@
+/* .container {
+    width: 100%;
+    background-color: #77726f;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 100px;
+} */
+
+.intro{
+    height: 200px;
+    width: 350px;
+    padding: 6px;
+    box-sizing: border-box;
+    position:absolute;
+    background:black;
+    color:aliceblue
+}
+
+.card-container {
+    /* display: block; */
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    /* margin-bottom: 50px; */
+    background-color: #77726f;
+    /* min-height: 100vh; */
+}
+
+.card {
+    flex: 1 1 calc(50%-25px);
+    text-align: center;
+    width: 400px;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+}
+
+.card img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-title {
+    font-size: 25px;
+    color: rgb(93, 125, 129);
+    margin-bottom: 20px;
+}
+
+.card-text {
+    color: #9dabb4;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.card-btn {
+    /* this means nothing else can be on the same line as it is its own individual line*/
+    display: inline-block;
+    background-color: #2e3943;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.card-btn:hover {
+    background-color: #9dabb4;
+}
+
+.card:hover{
+    cursor:pointer;
+}
+
+
+
+/* Sign Up Form */
+
+section {
+    border: 2px white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    /* background-color: #9dabb4; */
+    background: url(https://i.pinimg.com/736x/c1/60/bb/c160bb1778b9fd68bc7de15ed5f574d3.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.wrapper {
+    width: 420px;
+    background: transparent;
+    color: azure;
+    border: 2px solid #9dabb4;
+    /* I learnt about back-drop filter + box-shadow */
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    padding: 30px 40px;
+}
+
+.wrapper h2 {
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 20px;
+    text-decoration: underline;
+}
+
+.wrapper h3 {
+    font-size: 16px;
+    text-align: center;
+    margin: -15px
+}
+
+.wrapper p {
+    font-size: 14px;
+}
+
+.input-box {
+    position: relative;
+    width: 100%;
+    height: 50px;
+    /* background: #e5d4ca; */
+    margin: 30px 0px;
+}
+
+.input-box input {
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    border: 2px solid #9dabb4;
+    border-radius: 50px;
+    font-size: 16px;
+    padding: 10px 20px;
+}
+
+/* ::placeholder something new that I learnt */
+.input-box input::placeholder {
+    color: rgb(248, 248, 248);
+}
+
+.input-box i {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    /* Something I learnt to help move elements up and down the page horizontally and vertically */
+    transform: translateY(-50%);
+    font-size: 20px;
+}
+
+.remember-forget {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin: -15px 0 15px
+}
+
+.remember-forget label input {
+    accent-color: #2e3943;
+    margin-right: 3px;
+}
+
+.remember-forget a {
+    color: aqua;
+    text-decoration: none;
+}
+
+.remember-forget a:hover {
+    text-decoration: underline;
+}
+
+.wrapper .btn {
+    width: 100%;
+    height: 40px;
+    background-color: #e5d4ca;
+    border: none;
+    border-radius: 40px;
+    font-size: 16px;
+    color: black;
+    font-weight: 800px;
+
+}
+
+.wrapper .register-link {
+    font-size: 10px;
+    text-align: center;
+    margin-top: -10px;
+}
+
+.register-link p a {
+    color: white;
+    font-size: 14px;
+    text-decoration: underline;
+    font-weight: 600px;
+}
+/* Sign Up Form */
+
+section {
+    border: 2px white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    /* background-color: #9dabb4; */
+    background: url(https://i.pinimg.com/736x/c1/60/bb/c160bb1778b9fd68bc7de15ed5f574d3.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.wrapper {
+    width: 420px;
+    background: transparent;
+    color: azure;
+    border: 2px solid #9dabb4;
+    /* I learnt about back-drop filter + box-shadow */
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    padding: 30px 40px;
+}
+
+.wrapper h2 {
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 20px;
+    text-decoration: underline;
+}
+
+.wrapper h3 {
+    font-size: 16px;
+    text-align: center;
+    margin: -15px
+}
+
+.wrapper p {
+    font-size: 14px;
+}
+
+.input-box {
+    position: relative;
+    width: 100%;
+    height: 50px;
+    /* background: #e5d4ca; */
+    margin: 30px 0px;
+}
+
+.input-box input {
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    border: 2px solid #9dabb4;
+    border-radius: 50px;
+    font-size: 16px;
+    padding: 10px 20px;
+}
+
+/* ::placeholder something new that I learnt */
+.input-box input::placeholder {
+    color: rgb(248, 248, 248);
+}
+
+.input-box i {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    /* Something I learnt to help move elements up and down the page horizontally and vertically */
+    transform: translateY(-50%);
+    font-size: 20px;
+}
+
+.remember-forget {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin: -15px 0 15px
+}
+
+.remember-forget label input {
+    accent-color: #2e3943;
+    margin-right: 3px;
+}
+
+.remember-forget a {
+    color: aqua;
+    text-decoration: none;
+}
+
+.remember-forget a:hover {
+    text-decoration: underline;
+}
+
+.wrapper .btn {
+    width: 100%;
+    height: 40px;
+    background-color: #e5d4ca;
+    border: none;
+    border-radius: 40px;
+    font-size: 16px;
+    color: black;
+    font-weight: 800px;
+
+}
+
+.wrapper .register-link {
+    font-size: 10px;
+    text-align: center;
+    margin-top: -10px;
+}
+
+.register-link p a {
+    color: white;
+    font-size: 14px;
+    text-decoration: underline;
+    font-weight: 600px;
+}
